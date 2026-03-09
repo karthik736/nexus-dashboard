@@ -70,11 +70,11 @@ export default function Sidebar({ activeNav, onNav, jobs }: Props) {
             display: 'flex', alignItems: 'center', justifyContent: 'center',
             color: 'var(--accent)', fontSize: 13, fontWeight: 700,
           }}>
-            S
+            K
           </div>
           <div>
             <div style={{ fontFamily: 'var(--font-mono)', fontSize: 11, color: 'var(--text)' }}>
-              Sarah Chen
+              Karthik
             </div>
             <div style={{ fontFamily: 'var(--font-mono)', fontSize: 10, color: 'var(--text-muted)' }}>
               Admin
@@ -87,7 +87,7 @@ export default function Sidebar({ activeNav, onNav, jobs }: Props) {
 }
 
 function NavItem({
-  id, label, icon, active, onClick, badge,
+  label, icon, active, onClick, badge,
 }: {
   id: string; label: string; icon: string
   active: boolean; onClick: () => void; badge?: number

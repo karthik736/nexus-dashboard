@@ -5,7 +5,7 @@ export const CAMPAIGNS_DATA: Campaign[] = [
     id: 'c001', name: 'Q4 Brand Awareness Blitz', status: 'active',
     budget: 125000, spent: 87432, impressions: 4820000, clicks: 142300,
     conversions: 3840, ctr: 2.95, startDate: '2024-10-01', endDate: '2024-12-31',
-    channel: 'Display', owner: 'Sarah Chen', tags: ['brand', 'awareness', 'Q4'],
+    channel: 'Display', owner: 'Karthik', tags: ['brand', 'awareness', 'Q4'],
   },
   {
     id: 'c002', name: 'Product Launch - Nova Series', status: 'processing',
@@ -41,7 +41,7 @@ export const CAMPAIGNS_DATA: Campaign[] = [
     id: 'c007', name: 'Influencer Partnership - TechBeat', status: 'active',
     budget: 35000, spent: 22400, impressions: 2840000, clicks: 124000,
     conversions: 2180, ctr: 4.37, startDate: '2024-10-15', endDate: '2024-11-15',
-    channel: 'Social', owner: 'Sarah Chen', tags: ['influencer', 'social'],
+    channel: 'Social', owner: 'Karthik', tags: ['influencer', 'social'],
   },
   {
     id: 'c008', name: 'Newsletter Nurture Sequence', status: 'pending',

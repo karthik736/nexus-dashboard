@@ -4,9 +4,10 @@ interface Props {
   children: ReactNode
   style?: React.CSSProperties
   className?: string
+  onClick?: (e: React.MouseEvent) => void
 }
 
-export default function Card({ children, style = {}, className }: Props) {
+export default function Card({ children, style = {}, className, onClick }: Props) {
   return (
     <div
       className={className}
@@ -17,6 +18,7 @@ export default function Card({ children, style = {}, className }: Props) {
         padding: 20,
         ...style,
       }}
+      onClick={onClick}
     >
       {children}
     </div>

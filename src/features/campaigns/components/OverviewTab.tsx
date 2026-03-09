@@ -2,12 +2,13 @@ import { useState } from 'react'
 import type { Campaign } from '@/types'
 import { Btn, Input, Select } from '@/components/ui'
 import { useUnsavedWarning } from '../hooks/useUnsavedWarning'
+import { Channel } from '@/types'
 
 interface FormState {
   name: string
   budget: number
   owner: string
-  channel: string
+  channel: Channel
   startDate: string
   endDate: string
 }
@@ -127,7 +128,7 @@ export default function OverviewTab({ campaign, onSave }: Props) {
         <div style={{ paddingLeft: 28 }}>
           <div style={{ marginBottom: 16 }}>
             <FieldLabel label="CHANNEL" />
-            <Select value={form.channel} onChange={(v) => set('channel', v)} options={CHANNEL_OPTIONS} style={{ width: '100%' }} />
+            <Select value={form.channel} onChange={(v) => set('channel', v as Channel)} options={CHANNEL_OPTIONS} style={{ width: '100%' }} />
           </div>
           <div style={{ marginBottom: 16 }}>
             <FieldLabel label="START DATE" />
